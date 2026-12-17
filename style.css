@@ -1,0 +1,173 @@
+
+body {
+    /* margin: 0;
+    padding: 0; */
+    background-color: #F3EBDD;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+background-color: 	#F3EBDD;
+    padding: 0px 10px;
+    box-sizing: border-box;
+    position: static;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+ 
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    color: #030906;
+    font-size: 20px;
+    padding: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #6B8F71;
+}
+ 
+
+#home {
+    position: relative;
+    width: 100%;
+    height: 500px;
+}
+section img{
+     
+    width: 100%;
+    height: 500px;
+    
+
+}
+
+.home-text{
+    position: absolute;
+  
+    top: 50px;
+    left: 10px;
+
+}
+
+
+  
+.home-text h1{
+    font-size: 80px;
+    font-weight: bold;
+color: #34483B;
+margin-top: 5px;
+margin-left: 10px;
+}
+
+
+.home-text h2 {
+    font-size: 45px;
+    color: #070505;
+    font-style: italic;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 100px;
+
+} 
+ 
+               /* about section  */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    /* Yahan se image aur text dono ko upar se neeche kar sakte ho */
+    padding-top: 100px;
+
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.about-text {
+    flex: 1;
+
+    /* Text box ki height fixed hai, is value ko change mat karna */
+    height: 480px;
+
+    box-sizing: border-box;
+    min-width: 0;
+
+    background-color: #E5DCCB;
+    border: 2px solid #6B8F71;
+    border-radius: 20px;
+
+    padding: 35px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    /* Text box se bahar ja sakta hai, box ka size nahi badhega */
+    overflow: visible;
+}
+
+.about-text h2 {
+    color: #6B8F71;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.about-text h1 {
+    color: #6B8F71;
+
+    /* Yahan se H1 ka font size barhao */
+    font-size: 70px;
+
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #1B2A22;
+
+    /* Yahan se Paragraph ka font size barhao */
+    font-size: 30px;
+
+    line-height: 1.7;
+    font-style: italic;
+    font-weight: 500;
+    margin: 0;
+}
+
+.about-image {
+    flex: 1;
+
+    /* Image box ki height fixed hai */
+    height: 480px;
+
+    min-width: 0;
+    border: 2px solid #6B8F71;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
